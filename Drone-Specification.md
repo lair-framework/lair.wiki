@@ -67,9 +67,9 @@ import (
 )
 
 const (
-      VERSION = "1.0.0"
-      TOOL = "foo"
-      USAGE = `
+      version = "1.0.0"
+      tool    = "foo"
+      usage   = `
 Usage:
   drone-foo <id> <filename>
   export LAIR_ID=<id>; drone-foo <filename>
@@ -88,11 +88,11 @@ func main() {
 	forcePorts := flag.Bool("force-ports", false, "")
 	tags := flag.String("tags", "", "")
 	flag.Usage = func() {
-		fmt.Println(USAGE)
+		fmt.Println(usage)
 	}
 	flag.Parse()
 	if *showVersion {
-		log.Println(VERSION)
+		log.Println(version)
 		os.Exit(0)
 	}
 	lairURL := os.Getenv("LAIR_API_SERVER")
