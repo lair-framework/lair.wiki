@@ -66,8 +66,10 @@ import (
 	"os"
 )
 
-var version = "1.0.0"
-var usage = `
+const (
+      VERSION = "1.0.0"
+      TOOL = "foo"
+      USAGE = `
 Usage:
   drone-foo <id> <filename>
   export LAIR_ID=<id>; drone-foo <filename>
@@ -78,6 +80,7 @@ Options:
   -force-ports    disable data protection in the API server for excessive ports
   -tags           a comma separated list of tags to add to every host that is imported
 `
+)
 
 func main() {
 	showVersion := flag.Bool("v", false, "")
@@ -85,11 +88,11 @@ func main() {
 	forcePorts := flag.Bool("force-ports", false, "")
 	tags := flag.String("tags", "", "")
 	flag.Usage = func() {
-		fmt.Println(usage)
+		fmt.Println(USAGE)
 	}
 	flag.Parse()
 	if *showVersion {
-		log.Println(version)
+		log.Println(VERSION)
 		os.Exit(0)
 	}
 	lairURL := os.Getenv("LAIR_API_SERVER")
