@@ -26,7 +26,7 @@ Drones should support the following options:
 ```
 -h show usage and exit
 -v show version and exit
--force-ports allow insecure SSL connections
+-force-ports disable data protection in the API server for excessive ports
 -k disable validation of SSL certificate
 -tags a comma separated list of tags to add to every host that is imported
 ```
