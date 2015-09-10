@@ -1,6 +1,6 @@
 Drones are how we create, update, and remove data from Lair. Drones communicate over HTTP using a JSON API. Unlike Lair v1, Lair v2 does not communicate directly with MongoDB. 
 
-If drones are adhering to the [drone specification](https://github.com/lair-framework/lair/wiki/Drone-Specification), they will authenticate using `LAIR_API_SERVER` environment variable. This environment variable is setup like so, using your Lair username and password, NOT the database:
+If drones are adhering to the [drone specification](https://github.com/lair-framework/lair/wiki/Drone-Specification), they will authenticate using a `LAIR_API_SERVER` environment variable. This environment variable is setup like so, using your Lair username and password, NOT the database:
 ```
 LAIR_API_SERVER=http(s)://username@password@host:port'
 ```
