@@ -114,3 +114,34 @@ $ ./api-server_linux_amd64
 ```
 
 ## Reverse HTTPS Proxy
+Finally, we'll use [Caddy](http://caddyserver.com/) as a reverse HTTPS proxy. In a new tab:
+
+Download and extract Caddy for your operating system:
+```
+$ curl -o caddy.tar.gz 'http://caddyserver.com/download/build?os=linux&arch=amd64&features='
+$ tar -zxvf caddy.tar.gz 
+```
+
+Generate SSL certificate:
+```
+$ openssl req -x509 -newkey rsa:2048 -nodes -keyout key.pem -out cert.pem -days 9999
+```
+
+Write the following into a file called Caddyfile:
+```
+# Change localhost to the interface you want to listen on.
+localhost:11013
+tls cert.pem key.pem
+proxy /api localhost:11015
+proxy / localhost:11014 {
+  websocket
+}
+```
+
+Start the proxy:
+```
+$ ./caddy --conf=Caddyfile
+localhost:11013
+```
+
+You can now browse to lair at https://localhost:11013.
