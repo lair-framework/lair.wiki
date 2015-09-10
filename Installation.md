@@ -56,7 +56,42 @@ rs0:OTHER> quit()
 ```
 
 ## Lair APP
+Download and extract the latest app tarball for your operating system from [here](https://github.com/lair-framework/lair/releases/latest):
+```
+$ wget https://github.com/lair-framework/lair/releases/download/v2.0.0/lair-v2.0.0-linux-amd64.tar.gz
+$ tar -zxvf lair-v2.0.0-linux-amd64.tar.gz
+$ cd bundle
+```
 
+The app requires node.js v0.10.40. We'll use [nvm](https://github.com/creationix/nvm) to install this along side any existing node.js installs. Install nvm (piping into sh here, feel free to use the manual instructions):
+```
+$ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.26.1/install.sh | bash
+$ source ~/.bashrc
+$ nvm install v0.10.40
+```
+You are now using node.js v0.10.40. You can use this version whenever you need to with `nvm use v0.10.40`
+
+Now we need to install node.js dependencies using npm:
+```
+$ cd programs/server
+$ npm i
+$ cd ../../
+```
+
+Next, we'll setup our required environment variables, consult Meteor documentation or the README in the current directory for more information:
+```
+$ export ROOT_URL=http://localhost
+$ export PORT=11014
+$ export MONGO_URL=mongodb://localhost:27017/lair
+$ export MONGO_OPLOG_URL=mongodb://localhost:27017/local
+```
+
+Finally, start the service:
+```
+$ node main.js
+Created admin@localhost with password e5a8c667aafbec3
+```
+On first run, the app will create the user `admin@localhost` with a random password. This will be how you initially login to the app.
 
 ## Lair API
 
