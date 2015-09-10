@@ -56,6 +56,8 @@ rs0:OTHER> quit()
 ```
 
 ## Lair APP
+Next, we will download and run the lair app. In a new tab:
+
 Download and extract the latest app tarball for your operating system from [here](https://github.com/lair-framework/lair/releases/latest):
 ```
 $ wget https://github.com/lair-framework/lair/releases/download/v2.0.0/lair-v2.0.0-linux-amd64.tar.gz
@@ -94,5 +96,21 @@ Created admin@localhost with password e5a8c667aafbec3
 On first run, the app will create the user `admin@localhost` with a random password. This will be how you initially login to the app.
 
 ## Lair API
+Next, we will download run our API. In a new tab:
+
+Download the latest binary for your operating system [here](https://github.com/lair-framework/api-server/releases/latest):
+```
+$ cd ../../../
+$ wget https://github.com/lair-framework/api-server/releases/download/v1.0.0/api-server_linux_amd64
+$ chmod +x api-server_linux_amd64
+```
+
+Setup the needed environment variables and start:
+```
+$ export MONGO_URL=mongodb://localhost:27017/lair
+$ export API_LISTENER=localhost:11015
+$ ./api-server_linux_amd64 
+2015/09/10 07:25:42 Listening on localhost:11015
+```
 
 ## Reverse HTTPS Proxy
