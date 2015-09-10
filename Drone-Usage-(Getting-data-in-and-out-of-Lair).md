@@ -2,11 +2,11 @@ Drones are how we create, update, and remove data from Lair. Drones communicate 
 
 If drones are adhering to the [drone specification](https://github.com/lair-framework/lair/wiki/Drone-Specification), they will authenticate using a `LAIR_API_SERVER` environment variable. This environment variable is setup like so, using your Lair username and password, NOT the database:
 ```
-LAIR_API_SERVER=http(s)://username@password@host:port'
+LAIR_API_SERVER='http(s)://username@password@host:port'
 ```
 Example:
 ```
-$ export LAIR_API_SERVER=https://admin@localhost:secretstuff@192.168.1.2:11013'
+$ export LAIR_API_SERVER='https://admin@localhost:secretstuff@192.168.1.2:11013'
 ``` 
 
 Drones are no longer distributed as a single Python package, instead many of them are now single compiled binaries, and are written in Go. For more information on writing drones, see the [drone specification](https://github.com/lair-framework/lair/wiki/Drone-Specification). Below is a list of drones that are ready for use:
