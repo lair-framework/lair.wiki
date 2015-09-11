@@ -101,7 +101,7 @@ Next, we will download run our API. In a new tab:
 Download the latest binary for your operating system [here](https://github.com/lair-framework/api-server/releases/latest):
 ```
 $ cd ../../../
-$ wget https://github.com/lair-framework/api-server/releases/download/v1.0.0/api-server_linux_amd64
+$ wget https://github.com/lair-framework/api-server/releases/download/v1.1.0/api-server_linux_amd64
 $ chmod +x api-server_linux_amd64
 ```
 
