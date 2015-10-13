@@ -7,6 +7,7 @@ LAIR_API_SERVER='http(s)://username:password@host:port'
 Example:
 ```
 $ export LAIR_API_SERVER='https://admin@localhost:secretstuff@192.168.1.2:11013'
+$ drone-nmap zsXkdFR98ZXnj7WqP file.xml
 ``` 
 
 ### SSL Certificate Errors
