@@ -118,7 +118,7 @@ Finally, we'll use [Caddy](http://caddyserver.com/) as a reverse HTTPS proxy. In
 
 Download and extract Caddy for your operating system:
 ```
-$ curl -o caddy.tar.gz 'http://caddyserver.com/download/build?os=linux&arch=amd64&features='
+$ curl -o caddy.tar.gz https://caddyserver.com/download/builds/160701193603904/caddy_linux_amd64_custom.tar.gz
 $ tar -zxvf caddy.tar.gz 
 ```
 
