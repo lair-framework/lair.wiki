@@ -19,11 +19,11 @@ $ cd lair
 ```
 
 ## Mongodb
-Next, we will download, start, and configure Mongodb. Download Mongodb for your operating system [here](https://www.mongodb.org/downloads).
+Next, we will download, start, and configure Mongodb. Download Mongodb for your operating system [here](https://www.mongodb.org/downloads). I suggest using the version marked "Linux 64-bit legacy".
 
 Download and extract:
 ```
-$ curl -o mongodb.tgz https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-ubuntu1404-3.0.6.tgz
+$ curl -o mongodb.tgz https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-3.2.1.tgz
 $ tar -zxvf mongodb.tgz
 ```
 
