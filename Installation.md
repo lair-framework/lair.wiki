@@ -114,12 +114,12 @@ $ ./api-server_linux_amd64
 ```
 
 ## Reverse HTTPS Proxy
-Finally, we'll use [Caddy](http://caddyserver.com/) as a reverse HTTPS proxy. In a new tab:
+Finally, we'll use [Caddy](https://github.com/mholt/caddy/releases/latest) as a reverse HTTPS proxy. In a new tab:
 
 Download and extract Caddy for your operating system:
 ```
-$ curl -o caddy.tar.gz https://caddyserver.com/download/builds/161801213921972/caddy_linux_amd64_custom.tar.gz
-$ tar -zxvf caddy.tar.gz 
+$ curl -o caddy.tar.gz https://github.com/mholt/caddy/releases/download/v0.8.1/caddy_linux_amd64.tar.gz
+$ tar -zxvf caddy_linux_amd64_custom.tar.gz 
 ```
 
 Generate SSL certificate:
