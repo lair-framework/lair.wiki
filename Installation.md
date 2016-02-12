@@ -141,7 +141,7 @@ proxy / localhost:11014 {
 Start the proxy:
 ```
 $ ./caddy --conf=Caddyfile
-localhost:11013
+0.0.0.0:11013
 ```
 
-You can now browse to lair at https://localhost:11013.
+You can now browse to lair at https://127.0.0.1:11013.
