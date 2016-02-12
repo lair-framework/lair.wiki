@@ -130,7 +130,7 @@ $ openssl req -x509 -newkey rsa:2048 -nodes -keyout key.pem -out cert.pem -days 
 Write the following into a file called Caddyfile:
 ```
 # Change localhost to the interface you want to listen on.
-localhost:11013
+0.0.0.0:11013
 tls cert.pem key.pem
 proxy /api localhost:11015
 proxy / localhost:11014 {
