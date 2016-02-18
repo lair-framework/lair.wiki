@@ -1,4 +1,4 @@
-These install instructions will walk you through installing individual server components. Most users will prefer using [Lair Manager](https://github.com/lair-framework/lair/wiki/Lair-Manager) over this method.
+These install instructions will walk you through installing individual server components. Most users will prefer using [Lair Manager](https://github.com/lair-framework/lair/wiki/Lair-Manager) (coming soon) over this method.
 
 For simplicity and for this guide to deal with various operating systems and configurations, each of these services will not run in the background. It is up to the reader to determine the best tools (upstart, systemd, etc) and configuration to use outside of this.
 
