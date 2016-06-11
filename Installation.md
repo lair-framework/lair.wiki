@@ -71,7 +71,7 @@ $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.26.1/install.sh |
 $ source ~/.bashrc
 $ nvm install v0.10.41
 ```
-You are now using node.js v0.10.41. You can use this version whenever you need to with `nvm use v0.10.40`
+You are now using node.js v0.10.41. You can use this version whenever you need to with `nvm use v0.10.41`
 
 Now we need to install node.js dependencies using npm:
 ```
