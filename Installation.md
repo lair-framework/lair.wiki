@@ -60,7 +60,7 @@ Next, we will download and run the lair app. In a new tab:
 
 Download and extract the latest app tarball for your operating system from [here](https://github.com/lair-framework/lair/releases/latest):
 ```
-$ wget https://github.com/lair-framework/lair/releases/download/v2.1.0/lair-v2.4.1-linux-amd64.tar.gz
+$ wget https://github.com/lair-framework/lair/releases/download/v2.4.1/lair-v2.4.1-linux-amd64.tar.gz
 $ tar -zxvf lair-v2.4.1-linux-amd64.tar.gz
 $ cd bundle
 ```
