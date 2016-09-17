@@ -8,7 +8,7 @@ Lair requires the following services to be fully functional:
 - [Mongodb](https://www.mongodb.org/downloads) is the database.
 - Reverse HTTPS proxy which is used for TLS and to proxy requests to the app and API through a single service. We'll be using [Caddy](http://caddyserver.com/), but [nginx](http://wiki.nginx.org/Main) will also work.
 
-The rest of this guide will assume you are using a clean install of Ubuntu 14.04. Not much changes for other operating systems beyond downloading dependencies.
+The rest of this guide will assume you are using a clean install of Ubuntu 14.04 with the "build-essential" package installed. Not much changes for other operating systems beyond downloading dependencies.
 
 ## Setup
 Start off by creating a tmux session and a directory to house all of our dependencies:
