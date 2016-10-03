@@ -76,6 +76,7 @@ You are now using node.js v0.10.41. You can use this version whenever you need t
 Now we need to install node.js dependencies using npm:
 ```
 $ cd programs/server
+$ sudo apt-get install g++
 $ npm i
 $ cd ../../
 ```
@@ -118,7 +119,7 @@ Finally, we'll use [Caddy](https://github.com/mholt/caddy/releases/latest) as a 
 
 Download and extract Caddy for your operating system:
 ```
-$ curl -o caddy.tar.gz https://github.com/mholt/caddy/releases/download/v0.8.1/caddy_linux_amd64.tar.gz
+$ curl -L -o caddy.tar.gz https://github.com/mholt/caddy/releases/download/v0.8.1/caddy_linux_amd64.tar.gz
 $ tar -zxvf caddy_linux_amd64_custom.tar.gz 
 ```
 
