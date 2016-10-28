@@ -146,3 +146,29 @@ $ ./caddy --conf=Caddyfile
 ```
 
 You can now browse to lair at https://127.0.0.1:11013.
+
+# Start up script
+[f41c0r](https://github.com/f41c0r) has provided the script below that will manage starting and stopping lair and it's required dependencies. Copy the below into a file and execute it, it will launch all the necessary components. Hitting any key while the script is running should kill all the necessary processes and shut down all the components:
+```
+export ROOT_URL=http://localhost
+export PORT=11014
+export MONGO_URL=mongodb://localhost:27017/lair
+export MONGO_OPLOG_URL=mongodb://localhost:27017/local
+export API_LISTENER=localhost:11015
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"  # This loads nvm
+
+./mongodb-linux-x86_64-3.2.1/bin/mongod --dbpath=db --bind_ip=localhost --quiet --nounixsocket --replSet rs0 &
+MONGOPROCESS=$!
+sleep 3
+cd bundle; nvm use v0.10.41; node main.js &
+cd ../; ./api-server_linux_amd64 &
+APIPROCESS=$(ps aux | grep "\.\/api-server_linux_amd64" | grep -v "grep" | tr -s ' ' | cut -f 2 -d ' ')
+sleep 2
+./caddy --conf=Caddyfile &
+CADDYPROCESS=$!
+
+trap "{ kill $MONGOPROCESS ; kill $CADDYPROCESS ; kill $APIPROCESS ; exit 1 }" SIGINT SIGTERM EXIT
+
+read towait
+```
