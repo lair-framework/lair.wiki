@@ -60,18 +60,21 @@ Next, we will download and run the lair app. In a new tab:
 
 Download and extract the latest app tarball for your operating system from [here](https://github.com/lair-framework/lair/releases/latest):
 ```
-$ wget https://github.com/lair-framework/lair/releases/download/v2.4.1/lair-v2.4.1-linux-amd64.tar.gz
-$ tar -zxvf lair-v2.4.1-linux-amd64.tar.gz
+$ wget https://github.com/lair-framework/lair/releases/download/v2.5.0/lair-v2.5.0-linux-amd64.tar.gz
+$ tar -zxvf lair-v2.5.0-linux-amd64.tar.gz
 $ cd bundle
 ```
 
-The app requires node.js v0.10.41. We'll use [nvm](https://github.com/creationix/nvm) to install this along side any existing node.js installs. Install nvm (piping into sh here, feel free to use the manual instructions):
+The app runs with the latest versions of node. We'll use [nvm](https://github.com/creationix/nvm) to install this along side any existing node.js installs. Install nvm (piping into sh here, feel free to use the manual instructions):
 ```
 $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.26.1/install.sh | bash
 $ source ~/.bashrc
-$ nvm install v0.10.41
 ```
-You are now using node.js v0.10.41. You can use this version whenever you need to with `nvm use v0.10.41`
+Next, find the latest LTS version of node from the Node.js site [here](https://nodejs.org/en/). As of the writing of this document, this version is v6.9.1. Install this with nvm:
+```
+$ nvm install v6.9.1
+```
+You are now using node.js v6.9.1. You can use this version whenever you need to with `nvm use v6.9.1`
 
 Now we need to install node.js dependencies using npm:
 ```
