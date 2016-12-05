@@ -150,6 +150,9 @@ $ ./caddy --conf=Caddyfile
 
 You can now browse to lair at https://127.0.0.1:11013.
 
+# Using Docker
+https://github.com/ryhanson/lair-docker
+
 # Start up script
 [f41c0r](https://github.com/f41c0r) has provided the script below that will manage starting and stopping lair and it's required dependencies. Copy the below into a file and execute it, it will launch all the necessary components. Hitting any key while the script is running should kill all the necessary processes and shut down all the components:
 ```
@@ -164,7 +167,7 @@ export NVM_DIR="$HOME/.nvm"
 ./mongodb-linux-x86_64-3.2.1/bin/mongod --dbpath=db --bind_ip=localhost --quiet --nounixsocket --replSet rs0 &
 MONGOPROCESS=$!
 sleep 3
-cd bundle; nvm use v0.10.41; node main.js &
+cd bundle; nvm use v6.9.1; node main.js &
 cd ../; ./api-server_linux_amd64 &
 APIPROCESS=$(ps aux | grep "\.\/api-server_linux_amd64" | grep -v "grep" | tr -s ' ' | cut -f 2 -d ' ')
 sleep 2
